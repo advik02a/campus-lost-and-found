@@ -69,7 +69,6 @@ SENDGRID_API_KEY=SG.XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 Uses secure SMTP with STARTTLS:
 - Connects to Gmail's servers via port 587
 - Requires Gmail account credentials
-
 **Setup:**
 1. Create a Gmail account
 2. Enable 2-Factor Authentication

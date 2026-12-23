@@ -38,7 +38,7 @@ const sendWithResend = async ({ to, subject, html }) => {
 
   const from = process.env.EMAIL_FROM || "Campus Lost & Found <onboarding@resend.dev>";
 
-  const response = await fetch("https://api.resend.com/v1/emails", {
+ const response = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: {
       Authorization: `Bearer ${process.env.RESEND_API_KEY}`,
