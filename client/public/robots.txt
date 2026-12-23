@@ -6,4 +6,4 @@ Disallow: /posts/
 Disallow: /verify-email/
 Disallow: /reset-password/
 
-Sitemap: https://YOUR-DOMAIN/sitemap.xml
+Sitemap: https://campuslostandfound.dev/sitemap.xml
